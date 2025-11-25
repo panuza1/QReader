@@ -16,7 +16,8 @@ setup(
     description="Robust and Straight-Forward solution for reading difficult and tricky QR codes "
     "within images in Python. Supported by a YOLOv8 QR Segmentation model.",
     long_description=open("README.md").read(),
-    long_description_content_type="text/markdown",
+    
+    long_description_content_type="texsudo apt-get install libzbar0t/markdown",
     install_requires=[
         "numpy",
         "opencv-python",
